@@ -3,7 +3,7 @@
 
 ## 👋 Hi, I'm Mustafa Eltayeb
 
-I'm a **19-year-old Information Systems student** with a strong passion for **Cybersecurity, Programming, and Entrepreneurship**.
+I'm a **20-year-old Information Systems student** with a strong passion for **Cybersecurity, Programming, and Entrepreneurship**.
 I’m constantly working on developing a **strong, balanced mindset** while building real technical and practical skills.
 
 ### 🔐 What I’m interested in
